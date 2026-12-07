@@ -1,15 +1,15 @@
 {
-  "version": "3.4.0",
-  "notes": "ChimeraMind v3.4.0",
-  "pub_date": "2026-11-17T06:25:17Z",
+  "version": "3.5.0",
+  "notes": "ChimeraMind v3.5.0",
+  "pub_date": "2026-12-07T13:56:26Z",
   "platforms": {
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWTZNY3JOUmh0RWZieVdWbGFDVGIyOWMzcG1kVGFlcG1IWTR5NmhjMElLYVV5dTBETnRlRkczQ3F4SkU5UHh5Y2Vab0g3c3JvNm9DRlB0WTZGSkRWelB2SUlUUVArSEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0ODk2NzE2CWZpbGU6Q2hpbWVyYU1pbmRfMy40LjBfYW1kNjQuQXBwSW1hZ2UKR3dySTJtYjcrK3FMQUROY09MbnFuY25HUFZ0ZTF5dlpUU0t2eGlmc1RJUGxOcXlPenpxdUxoSXRBTmpoVzVaY05tL04xcWJ5R2NudWxtYzN5S2J0QWc9PQo=",
-      "url": "https://github.com/paulet4a-commits/ChimeraMind-releases/releases/download/v3.4.0/ChimeraMind_3.4.0_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWTZNY3JOUmh0RVJJSGNwYTlGWGNHOWdLa1pFUHpFMDhNaEZPT3Q2Ujlod2g3WEZZMkVWcCtkQjMzK1NYQ2NlSzh3MGQwL29ETjNac2lCdUJFZmhsUk1iYzhXYlF4U3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjUxNzc0CWZpbGU6Q2hpbWVyYU1pbmRfMy41LjBfYW1kNjQuQXBwSW1hZ2UKWFBqMlJJYUpTRnBtc2p4QUlZdnNZYTFFSVJoMlYwMldvNmVBQXY3UmFZbjhsMHV2bXJVNnBoOVhYY04vYnRzSm54Y2FNSmpkczdDVmZ1VmdXQ0J5Qmc9PQo=",
+      "url": "https://github.com/paulet4a-commits/ChimeraMind-releases/releases/download/v3.5.0/ChimeraMind_3.5.0_amd64.AppImage"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWTZNY3JOUmh0RVk3OVgyOVhpbVIwTndDakxHdGFEdjJsVU9VNkNSOWJTcVU2N0FIRlFVUFpoRnpLSVhXNmVwVGRJTlhweldOcUZiMDMrYVhDMDhGQ0JOWkVlLzFndFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0ODk3MjM4CWZpbGU6Q2hpbWVyYU1pbmRfMy40LjBfeDY0LXNldHVwLm5zaXMuemlwCkdEczg1K1E3Q1JRV05ZVEZpb3NWN2tQdVdTUk1NUDNxR3NQSDYrd2NEUU55azZjREhneFNWOHBpODFjd3BoMDlzZENqZUpjQTVqRHBRSzJ3MTYzVkJ3PT0K",
-      "url": "https://github.com/paulet4a-commits/ChimeraMind-releases/releases/download/v3.4.0/ChimeraMind_3.4.0_x64-setup.nsis.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWTZNY3JOUmh0RVJLSm1rS2NVSHlkWHFsVXNabno4bSszMDZQcTZsYm0vNmF2SDZIQ0dic2I5UEIyVUN0TG0yTjJWQjVMaVFDOTA0Vi80RXNzQkViRG5KMUovcnY3N3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ5MTMxCWZpbGU6Q2hpbWVyYU1pbmRfMy41LjBfeDY0LXNldHVwLm5zaXMuemlwCjRoUXg5S0RUY0JXeWZoWkZ2VFIxU2dIWi9RUzJ6dEhEOEpQVitJSWFqc0V5SklLcmRSVWZOZWt5czNUdUo3bjNEOXFrc3cybno0ZFpkaW5nQjBBQkJnPT0K",
+      "url": "https://github.com/paulet4a-commits/ChimeraMind-releases/releases/download/v3.5.0/ChimeraMind_3.5.0_x64-setup.nsis.zip"
     }
   }
 }
